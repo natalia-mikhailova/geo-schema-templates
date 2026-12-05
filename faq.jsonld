@@ -1,0 +1,22 @@
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What makes a B2B website agent-ready?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Clean robots.txt access for AI crawlers, structured llms.txt navigation, RFC 8288 Link headers, Markdown responses, and Wikidata-linked Schema.org entities."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How is GEO different from traditional SEO?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Traditional SEO optimizes for ten blue links, while GEO optimizes entity clarity, citability, and machine-readable access for AI answer engines and autonomous agents."
+      }
+    }
+  ]
+}
