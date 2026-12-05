@@ -1,0 +1,17 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Case Study or Technical Guide Title",
+  "description": "Clear summary of the problem, solution, and measurable outcome.",
+  "url": "https://example.com/insights/article-slug",
+  "datePublished": "2026-10-01",
+  "dateModified": "2026-11-15",
+  "author": {
+    "@type": "Person",
+    "name": "Author Name",
+    "url": "https://www.linkedin.com/in/author/"
+  },
+  "publisher": {
+    "@id": "https://example.com/#organization"
+  }
+}
